@@ -1,0 +1,6 @@
+{
+  "name": "Karan Clinic",
+  "description": "Karan Clinic — Multi-specialty outpatient clinic, inpatient wards, specialist doctors, 24/7 emergency care, and instant WhatsApp appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
